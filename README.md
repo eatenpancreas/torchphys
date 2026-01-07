@@ -1,6 +1,7 @@
-# Realistic Torches BT
+# Torchphys
 
-Realistic Torches BT makes fire-based light sources behave more dynamically and immersive.
+Torchphys is a fork of Realistic Torches BT for Minecraft Fabric 1.21.1
+It makes fire-based light sources behave more dynamically and immersive.
 
 ## Features
 
