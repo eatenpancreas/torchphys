@@ -1,6 +1,6 @@
-# Torchphys
+# Torch physics
 
-Torchphys is a fork of Realistic Torches BT for Minecraft Fabric 1.21.1
+Torch physics is a fork of Realistic Torches BT for Minecraft Fabric 1.21.1
 It makes fire-based light sources behave more dynamically and immersive.
 
 ## Features
